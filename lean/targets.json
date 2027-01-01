@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "7663eb2c97dced5a39c488dfefec2b6d7702bd35f3775e7c3fe80f2b361bfcbe",
-      "source": {
-        "revision": "bf9ff49795721a75e3afb7596d615d24643ac438",
-        "path": "README.md",
-        "sha256": "c8c749c6e9bbf8d252fedfcad9d09f686feb2fb8a6459dd2c6a2c7df77910ba6",
-        "authors": [
-          "Leonardo de Moura"
-        ],
-        "locator": "Lean 4 v4.35.0, Init.Data.Nat.Div.Basic, Nat.mod_eq_of_lt, lines 186 through 190",
-        "prior_credit": "The original Lean core file credits Leonardo de Moura and contains the proof. This is a staging check of manuscript and target replacement, with no new mathematical claim."
-      },
       "reading": {
         "en": {
           "statement": "For any natural numbers a and b with a strictly less than b, the remainder of a divided by b equals a.",
@@ -35,7 +23,43 @@
           "title": "预发原稿校正验收 被除数小于除数时的余数",
           "value": "借助已有证明的命题检查同号校正是否让新原稿和目标进入审核，同时保留旧稿。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero is allowed as a dividend with any positive divisor. A zero divisor and equality of the two numbers are excluded by the premise. Replacing strict inequality by a weak one would fail at a = b = 1.",
+        "correspondence": {
+          "conclusion": "The equation a % b = a asserts that the remainder is exactly the dividend. It matches the original theorem and both language versions of the manuscript.",
+          "correspondence": "The two explicit universal quantifiers introduce the same natural numbers as the implicit binders in Nat.mod_eq_of_lt. Its argument h becomes the premise of the implication and its result is the same equation.",
+          "definitions": "The type Nat includes zero. The expression a % b denotes the natural number remainder when a is divided by b, with the dividend and divisor in that order.",
+          "hypotheses": "The only premise is the strict inequality a < b. This already implies that b is positive, so no extra assumption on the divisor is needed.",
+          "reviewer": "site-review-DQjb_wm26YnZXbza9ZQ3y_DYniNpy9w0RYvAAD323iE",
+          "scope": "Only the remainder for a dividend strictly below the divisor is asserted. Both the source theorem and the frozen text make this restriction.",
+          "source_statement": "For any natural numbers a and b with a strictly less than b, the remainder of a divided by b equals a."
+        },
+        "dependencies": "The file imports Mathlib. The proposition uses the standard natural number order, remainder and equality. The cited Lean core proof applies Nat.mod_eq_ite and rules out the recursive branch using a < b.",
+        "domains": "The universal binders range over every pair of natural numbers a and b, corresponding to the two implicit natural number parameters of the source theorem.",
+        "evidence": {
+          "audit_sha256": "4207713c7101095bb2ba8902531cabcd6f8224febea1efe40db13ad0e243eb71",
+          "owner_pull_request": 1,
+          "proposal_sha256": "61ea2cee44d21b0217cd93bf9612a815f740c2e3e047852c5a7ba99c164718d3"
+        },
+        "nonvacuity": "The pair a = 0 and b = 1 satisfies the premise and has remainder zero. The pair a = 2 and b = 3 also satisfies the premise and has remainder two.",
+        "preparer": "site-publication-bf9ff49795721a75e3afb7596d615d24643ac438",
+        "reviewer": "site-review-DQjb_wm26YnZXbza9ZQ3y_DYniNpy9w0RYvAAD323iE",
+        "source_sha256": "c8c749c6e9bbf8d252fedfcad9d09f686feb2fb8a6459dd2c6a2c7df77910ba6",
+        "target_digest": "7663eb2c97dced5a39c488dfefec2b6d7702bd35f3775e7c3fe80f2b361bfcbe"
+      },
+      "source": {
+        "authors": [
+          "Leonardo de Moura"
+        ],
+        "locator": "Lean 4 v4.35.0, Init.Data.Nat.Div.Basic, Nat.mod_eq_of_lt, lines 186 through 190",
+        "path": "README.md",
+        "prior_credit": "The original Lean core file credits Leonardo de Moura and contains the proof. This is a staging check of manuscript and target replacement, with no new mathematical claim.",
+        "revision": "bf9ff49795721a75e3afb7596d615d24643ac438",
+        "sha256": "c8c749c6e9bbf8d252fedfcad9d09f686feb2fb8a6459dd2c6a2c7df77910ba6"
+      },
+      "state": "ready",
+      "target_digest": "7663eb2c97dced5a39c488dfefec2b6d7702bd35f3775e7c3fe80f2b361bfcbe"
     }
   }
 }
