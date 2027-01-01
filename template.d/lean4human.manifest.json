@@ -1,0 +1,55 @@
+{
+  "schema": "trureturing-books.template-manifest.v1",
+  "template": "lean4human",
+  "version": "1.0.0",
+  "files": {
+    ".chrono-harness/cleanup.json": {
+      "sha256": "67a476567b9e7cf54abe568f527714305c09f7e9e980a9df7267d7dc8cd5379e",
+      "mode": "100644"
+    },
+    ".github/problem-input.cjs": {
+      "sha256": "339f15451c3ef256a33ce1332c067b6dd4b5eeaff65d2865dd6d219c85c41bc6",
+      "mode": "100644"
+    },
+    ".github/problem-input.json": {
+      "sha256": "df7c5d9931bdb17b68f7cb36588bc1b601b843eb2b1ffc5aa8480015840cdda5",
+      "mode": "100644"
+    },
+    ".github/problem-input.test.cjs": {
+      "sha256": "836e63eec80c92a1010607277521f5e70393c0b2ed6d0b742734f94ddeaa203b",
+      "mode": "100644"
+    },
+    ".github/solution-paper.cjs": {
+      "sha256": "f05a94e510e05672a956d3d1754ec9b250f005afe32256992e113b527148c2e0",
+      "mode": "100644"
+    },
+    ".github/solution-paper.sh": {
+      "sha256": "5b9ba4784c77912ccec450d2d52ff403fff1512de2397ff1e3b2b01ab84e11aa",
+      "mode": "100644"
+    },
+    ".github/solution-paper.test.cjs": {
+      "sha256": "5757e5a10e7997ca8d914196d603c17cb4c264f3305f5cf0abb0fdf3285d2f55",
+      "mode": "100644"
+    },
+    ".github/solution-paper.test.sh": {
+      "sha256": "7d6d34d21f91f7dd4e352c051d519f82a1d1f485e4e8dacb3b15dea87fae8e2c",
+      "mode": "100644"
+    },
+    ".github/workflows/layer-lean4human-contract.yml": {
+      "sha256": "cdaa52ab3fb36361b1a9300ae372e8501b156ca9be9c3db2fb703ecb16f53093",
+      "mode": "100644"
+    },
+    ".github/workflows/layer-lean4human-problem-input.yml": {
+      "sha256": "c8fee784480f15c4eb2e136cb2c15eda41c3995aa0fa4197227f7c5d3d41085f",
+      "mode": "100644"
+    },
+    ".github/workflows/layer-lean4human-solution-paper.yml": {
+      "sha256": "5af305af0b4b29ed29fe6231280e71cec312c92cd24f7cceb6f1e6421529b30d",
+      "mode": "100644"
+    },
+    "docs/layer-lean4human/SOLUTION-PAPER.md": {
+      "sha256": "75115d30448847f0576e3db59f82d951deae2752125c69f8048fdf286a1ee7be",
+      "mode": "100644"
+    }
+  }
+}
