@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human-staging/L4H-20270101-204315-E941-StagingSourceCorrectionRemainderBelowDivisor",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "379ee00eadedee2fcde19fa52df6e8059de0611f393f27e080db366f4ec53bdd",
+      "source": {
+        "revision": "de4c3329e2193a9453552aa3937824bdb0c37335",
+        "path": "README.md",
+        "sha256": "14d712f173dd874438bf4bd59d8883babf427f3cb3572fa64b1f419d53c9e92d",
+        "authors": [
+          "Leonardo de Moura"
+        ],
+        "locator": "Lean 4 v4.35.0, Init.Data.Nat.Div.Basic, Nat.mod_eq_of_lt, lines 186 through 190",
+        "prior_credit": "The original Lean core file credits Leonardo de Moura and contains the proof. This is a staging check of manuscript and target replacement, with no new mathematical claim."
+      },
+      "reading": {
+        "en": {
+          "statement": "For any natural numbers n and k with n strictly less than k, the remainder of n divided by k equals n.",
+          "title": "Staging source correction for a dividend below the divisor",
+          "value": "A known result lets us check that only the corrected source and Lean file enter review and that the original version remains readable."
+        },
+        "zh": {
+          "statement": "对任意自然数 n 和 k，若 n 严格小于 k，则 n 除以 k 的余数等于 n。",
+          "title": "预发原稿校正验收 被除数小于除数时的余数",
+          "value": "借助已有证明的命题检查同号校正是否让新原稿和目标进入审核，同时保留旧稿。"
+        }
+      }
+    }
+  }
 }
