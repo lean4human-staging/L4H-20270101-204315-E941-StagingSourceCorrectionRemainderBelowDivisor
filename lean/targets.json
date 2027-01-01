@@ -13,11 +13,11 @@
     "proposition": {
       "kind": "written-result",
       "state": "preparing",
-      "target_digest": "379ee00eadedee2fcde19fa52df6e8059de0611f393f27e080db366f4ec53bdd",
+      "target_digest": "7663eb2c97dced5a39c488dfefec2b6d7702bd35f3775e7c3fe80f2b361bfcbe",
       "source": {
-        "revision": "de4c3329e2193a9453552aa3937824bdb0c37335",
+        "revision": "bf9ff49795721a75e3afb7596d615d24643ac438",
         "path": "README.md",
-        "sha256": "14d712f173dd874438bf4bd59d8883babf427f3cb3572fa64b1f419d53c9e92d",
+        "sha256": "c8c749c6e9bbf8d252fedfcad9d09f686feb2fb8a6459dd2c6a2c7df77910ba6",
         "authors": [
           "Leonardo de Moura"
         ],
@@ -26,12 +26,12 @@
       },
       "reading": {
         "en": {
-          "statement": "For any natural numbers n and k with n strictly less than k, the remainder of n divided by k equals n.",
+          "statement": "For any natural numbers a and b with a strictly less than b, the remainder of a divided by b equals a.",
           "title": "Staging source correction for a dividend below the divisor",
           "value": "A known result lets us check that only the corrected source and Lean file enter review and that the original version remains readable."
         },
         "zh": {
-          "statement": "对任意自然数 n 和 k，若 n 严格小于 k，则 n 除以 k 的余数等于 n。",
+          "statement": "对任意自然数 a 和 b，若 a 严格小于 b，则 a 除以 b 的余数等于 a。",
           "title": "预发原稿校正验收 被除数小于除数时的余数",
           "value": "借助已有证明的命题检查同号校正是否让新原稿和目标进入审核，同时保留旧稿。"
         }
