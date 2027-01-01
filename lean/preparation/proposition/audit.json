@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero is allowed as a dividend with any positive divisor. A zero divisor and equality of the two numbers are excluded by the premise. Replacing strict inequality by a weak one would fail at a = b = 1.",
+      "clause": "remainder",
+      "conclusion": "The equation a % b = a asserts that the remainder is exactly the dividend. It matches the original theorem and both language versions of the manuscript.",
+      "definitions": "The type Nat includes zero. The expression a % b denotes the natural number remainder when a is divided by b, with the dividend and divisor in that order.",
+      "dependencies": "The file imports Mathlib. The proposition uses the standard natural number order, remainder and equality. The cited Lean core proof applies Nat.mod_eq_ite and rules out the recursive branch using a < b.",
+      "hypotheses": "The only premise is the strict inequality a < b. This already implies that b is positive, so no extra assumption on the divisor is needed.",
+      "nonvacuity": "The pair a = 0 and b = 1 satisfies the premise and has remainder zero. The pair a = 2 and b = 3 also satisfies the premise and has remainder two.",
+      "quantifiers": "The universal binders range over every pair of natural numbers a and b, corresponding to the two implicit natural number parameters of the source theorem.",
+      "scope_and_credit": "The Lean 4 v4.35.0 source file Init.Data.Nat.Div.Basic credits Leonardo de Moura and proves Nat.mod_eq_of_lt at lines 186 through 190. This staging correction renames bound variables and makes no claim of a new mathematical result.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "61ea2cee44d21b0217cd93bf9612a815f740c2e3e047852c5a7ba99c164718d3",
+  "repository": "lean4human-staging/L4H-20270101-204315-E941-StagingSourceCorrectionRemainderBelowDivisor",
+  "reviewer_operation": "site-review-DQjb_wm26YnZXbza9ZQ3y_DYniNpy9w0RYvAAD323iE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The English and Chinese statements cover all pairs of natural numbers with the dividend strictly smaller than the divisor. The target expresses exactly the hypothesis and conclusion of Nat.mod_eq_of_lt in Lean 4 v4.35.0. The new names align with the source and change no mathematical condition.",
+  "source_digest": "c8c749c6e9bbf8d252fedfcad9d09f686feb2fb8a6459dd2c6a2c7df77910ba6",
+  "target_id": "proposition"
+}

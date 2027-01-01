@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For any natural numbers a and b with a strictly less than b, the remainder of a divided by b equals a.",
+      "id": "remainder",
+      "lean_fragment": "∀ a b : Nat, a < b → a % b = a",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-bf9ff49795721a75e3afb7596d615d24643ac438",
+  "reading": {
+    "en": {
+      "contribution": "The staging exercise checks that the corrected manuscript and its matching target reach admission under the original identifier. It makes no new mathematical claim.",
+      "credit": "The original proof is Nat.mod_eq_of_lt in the Lean 4 core file Init.Data.Nat.Div.Basic, which credits Leonardo de Moura.",
+      "motivation": "A known result lets us check that only the corrected source and Lean file enter review and that the original version remains readable.",
+      "statement": "For any natural numbers a and b with a strictly less than b, the remainder of a divided by b equals a.",
+      "title": "Staging source correction for a dividend below the divisor"
+    },
+    "zh": {
+      "contribution": "本预发样本只检验更正后的原稿和目标能否按原题号准入，未提出新的数学结论。",
+      "credit": "Lean 4 核心库 Init.Data.Nat.Div.Basic 文件署名 Leonardo de Moura，原文已证明 Nat.mod_eq_of_lt。",
+      "motivation": "借助已有证明的命题检查同号校正是否让新原稿和目标进入审核，同时保留旧稿。",
+      "statement": "对任意自然数 a 和 b，若 a 严格小于 b，则 a 除以 b 的余数等于 a。",
+      "title": "预发原稿校正验收 被除数小于除数时的余数"
+    }
+  },
+  "repository": "lean4human-staging/L4H-20270101-204315-E941-StagingSourceCorrectionRemainderBelowDivisor",
+  "review_scope": {
+    "boundary_cases": "Zero is allowed as a dividend with any positive divisor. A zero divisor and equality of the two numbers are excluded by the premise. Replacing strict inequality by a weak one would fail at a = b = 1.",
+    "correspondence": {
+      "conclusion": "The equation a % b = a asserts that the remainder is exactly the dividend. It matches the original theorem and both language versions of the manuscript.",
+      "correspondence": "The two explicit universal quantifiers introduce the same natural numbers as the implicit binders in Nat.mod_eq_of_lt. Its argument h becomes the premise of the implication and its result is the same equation.",
+      "definitions": "The type Nat includes zero. The expression a % b denotes the natural number remainder when a is divided by b, with the dividend and divisor in that order.",
+      "hypotheses": "The only premise is the strict inequality a < b. This already implies that b is positive, so no extra assumption on the divisor is needed.",
+      "reviewer": "site-review-DQjb_wm26YnZXbza9ZQ3y_DYniNpy9w0RYvAAD323iE",
+      "scope": "Only the remainder for a dividend strictly below the divisor is asserted. Both the source theorem and the frozen text make this restriction.",
+      "source_statement": "For any natural numbers a and b with a strictly less than b, the remainder of a divided by b equals a."
+    },
+    "dependencies": "The file imports Mathlib. The proposition uses the standard natural number order, remainder and equality. The cited Lean core proof applies Nat.mod_eq_ite and rules out the recursive branch using a < b.",
+    "domains": "The universal binders range over every pair of natural numbers a and b, corresponding to the two implicit natural number parameters of the source theorem.",
+    "nonvacuity": "The pair a = 0 and b = 1 satisfies the premise and has remainder zero. The pair a = 2 and b = 3 also satisfies the premise and has remainder two.",
+    "preparer": "site-publication-bf9ff49795721a75e3afb7596d615d24643ac438",
+    "reviewer": "site-review-DQjb_wm26YnZXbza9ZQ3y_DYniNpy9w0RYvAAD323iE",
+    "source_sha256": "c8c749c6e9bbf8d252fedfcad9d09f686feb2fb8a6459dd2c6a2c7df77910ba6",
+    "target_digest": "7663eb2c97dced5a39c488dfefec2b6d7702bd35f3775e7c3fe80f2b361bfcbe"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Leonardo de Moura"
+    ],
+    "locator": "Lean 4 v4.35.0, Init.Data.Nat.Div.Basic, Nat.mod_eq_of_lt, lines 186 through 190",
+    "path": "README.md",
+    "prior_credit": "The original Lean core file credits Leonardo de Moura and contains the proof. This is a staging check of manuscript and target replacement, with no new mathematical claim.",
+    "revision": "bf9ff49795721a75e3afb7596d615d24643ac438",
+    "sha256": "c8c749c6e9bbf8d252fedfcad9d09f686feb2fb8a6459dd2c6a2c7df77910ba6"
+  },
+  "source_digest": "c8c749c6e9bbf8d252fedfcad9d09f686feb2fb8a6459dd2c6a2c7df77910ba6",
+  "sources": {
+    "README.md": {
+      "sha256": "c8c749c6e9bbf8d252fedfcad9d09f686feb2fb8a6459dd2c6a2c7df77910ba6"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := ∀ a b : Nat, a < b → a % b = a\n",
+    "state": "preparing",
+    "target_digest": "7663eb2c97dced5a39c488dfefec2b6d7702bd35f3775e7c3fe80f2b361bfcbe"
+  },
+  "target_id": "proposition"
+}
