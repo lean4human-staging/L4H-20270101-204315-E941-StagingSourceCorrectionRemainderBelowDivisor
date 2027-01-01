@@ -1,3 +1,3 @@
 import Mathlib
 
-def wishpool_target_prop : Prop := ∀ n k : Nat, n < k → n % k = n
+def wishpool_target_prop : Prop := ∀ a b : Nat, a < b → a % b = a
